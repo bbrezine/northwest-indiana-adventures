@@ -193,3 +193,35 @@ footer a:hover {
     border-radius: 8px;
     margin-bottom: 25px;
 }
+
+/* Day Trips Comparison Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #006d77;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f7f7;
+}
+
+@media (max-width: 600px) {
+    th, td {
+        padding: 8px;
+        font-size: 0.85em;
+        overflow-wrap: anywhere;
+    }
+}
