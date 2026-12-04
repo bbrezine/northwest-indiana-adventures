@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,6 +9,17 @@
         content="Discover outdoor activities in Northwest Indiana, including Indiana Dunes National Park, Lake Michigan beaches, hiking trails, and local parks.">
     <title>Northwest Indiana Adventures | Outdoor Activities</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7VFW4LLF4J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-7VFW4LLF4J');
+    </script>
 </head>
 
 <body>
@@ -36,6 +48,12 @@
             </p>
         </section>
 
+        <img
+            src="outdoor-adventures.jpg"
+            alt="Scenic sandy pathway leading toward the beach"
+            class="hero-image"
+        >
+
         <section class="activities">
             <h2>Popular Outdoor Destinations</h2>
 
@@ -50,7 +68,8 @@
                         It is a great place to spend the day enjoying
                         nature with family or friends.
                     </p>
-                    <a href="https://www.nps.gov/indu/index.htm" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.nps.gov/indu/index.htm"
+                        target="_blank" rel="noopener noreferrer">
                         Visit Indiana Dunes National Park
                     </a>
                 </article>
@@ -84,8 +103,6 @@
             </div>
         </section>
 
-        <img src="outdoor-adventures.jpg" alt="Scenic Lake Michigan shoreline and natural landscape" class="hero-image">
-
         <section class="welcome">
             <h2>Experience the Outdoors</h2>
             <p>
@@ -96,7 +113,12 @@
                 they can enjoy while exploring the region.
             </p>
 
-            <video controls preload="metadata" playsinline style="width: 100%; max-width: 700px; height: auto;">
+            <video
+                controls
+                preload="metadata"
+                playsinline
+                style="width: 100%; max-width: 700px; height: auto;"
+            >
                 <source src="outdoor-video.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
             </video>
@@ -104,7 +126,7 @@
             <p>
                 <small>
                     Video courtesy of Pexels.
-                    Footage is illustrative of Indiana's natural scenery.
+                    Footage is illustrative of the region's natural beauty.
                 </small>
             </p>
         </section>
